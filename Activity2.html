@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+</head>
+<body>
+
+<h2>Join Our Mailing List</h2>
+
+<form onsubmit="validateForm()">
+  <label for="fname">First name:</label><br>
+  <input type="text" id="fname" name="fname"><br>
+  <label for="lname">Last name:</label><br>
+  <input type="text" id="lname" name="lname"><br><br>
+  <label for="email">Email:</label><br>
+  <input type="email" id="email" name="email"><br><br>
+  <input type="submit" value="Submit">
+</form>
+
+<script>
+function validateForm() {
+   let fname = document.getElementById("fname").value;
+   let lname = document.getElementById("lname").value;
+   let email = document.getElementById("email").value;
+
+   if (fname === "" || lname === "" || email === ""){
+       alert("Error: All fields need to be filled out")
+       return false;
+   }
+   alert('Hello ${fname} ${lname}. Your email ${email} has been added to mailing list');
+   return true;
+}
+
+</script>
+
+</body>
+</html>

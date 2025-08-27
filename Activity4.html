@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Activity 4 - Checkbox Toggle</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background-color: white;
+            color: black;
+        }
+        #toggleText {
+            margin-top: 20px;
+        }
+        .dark-theme {
+            background-color: #222;
+            color: white;
+        }
+        .dark-theme button {
+            background-color: #555;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="mainHeading">Welcome to My Homepage</h1>
+    <p id="toggleText">This is some text that can be hidden or shown.</p>
+
+    <!-- Checkbox to hide/unhide -->
+    <label>
+        <input type="checkbox" onclick="toggleVisibility()"> Hide/Show Text
+    </label>
+
+    <br><br>
+
+    <!-- Checkbox to toggle light/dark theme -->
+    <label>
+        <input type="checkbox" onclick="toggleTheme()"> Dark Mode
+    </label>
+
+    <script>
+        function toggleVisibility() {
+            let text = document.getElementById("toggleText");
+            text.hidden = !text.hidden;
+        }
+
+        function toggleTheme() {
+            document.body.classList.toggle("dark-theme");
+        }
+    </script>
+
+</body>
+</html>

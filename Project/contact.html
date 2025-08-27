@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>My Portfolio - Contact</title>
+         <link rel="stylesheet" href="style.css" />
+         
+    </head>
+    <body data-page="contact">
+        <div class="theme-toggle">
+            <div class="theme-slider" id="themeSlider"></div>
+        </div>
+        <header class="site-header">
+            <nav class="nav">
+                <div class="logo">My Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">About</a></li>                
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>    
+                </ul>
+
+                <div class="theme-slider-container">
+                    <span class="theme-icon">☀️</span>
+                    <div class="theme-slider" onclick="toggleTheme()" id="themeSlider"></div>
+                    <span class="theme-icon">🌙</span>
+                </div>
+            </nav>
+
+            <!-- Accessibility Controls-->
+            <div class="a11y-controls">
+                <label>
+                    Font size:
+                    <select id="fontSize">
+                        <option value="100">Normal</option>
+                        <option value="110">Large</option>
+                        <option value="120">XL</option>
+                        <option value="140">XXL</option>
+                    </select>
+                </label>
+                <label>
+                    Font colour:
+                    <input type="color" id="fontColor" value="#1a1a1a" />
+                </label>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="card">
+                <h1>Contact Me</h1>
+                <p>Get in touch! Fill out the form below and I'll get back to you soon.</p>
+                <form id="contactForm" class="grid-form" autocomplete="on">
+                    <label>Your Name:
+                       <input type="text" id="cName" placeholder="Chaitanya" required />
+                    </label><br>
+                    <label>Your Email:
+                       <input type="email" id="cEmail" placeholder="ck@example.com" required />
+                    </label><br>
+                    <label>Subject
+                       <input type="text" id="cSubject" placeholder="Hello!" required />
+                    </label><br>
+                    <label>Message:
+                       <textarea id="cMessage" rows="6" placeholder="Write your message..." required></textarea>
+                    </label><br>                    
+                    <button type="submit" class="btn">Send</button>
+                </form>
+            </section>
+        </main>
+            
+        <footer class="site-footer">© <span id="year"></span> My Portfolio</footer>    
+
+        <script src="script.js"></script>
+
+    </body>
+</html>

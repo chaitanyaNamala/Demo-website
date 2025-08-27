@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <!-- encoding -->
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Document</title>
+         <style>
+            p {
+                border-color: brown;
+                background-color: rgb(0, 255, 123);
+                font-size: 32px;
+                font-style: italic;
+
+              }
+            h1 {
+                background-color: rgb(179, 255, 0);
+                font-size: 32px;
+                font-style: italic;
+            }
+         </style>
+         <script type="text/javascript">
+            //console.log("Hello World")
+            const people = ["Sree","Meghana","Raji"];
+            const finalList = [];
+            people.forEach(n => {
+                if(n.includes("a")){
+                    finalList.push(n);
+                }
+               console.log(finalList);
+            });
+         </script>
+    </head>
+    <body>
+        <nav>
+        <a href="index.html" target="_self">Home</a>
+        <a href="aboutme.html" target="_blank">About Me</a>
+        <a href="./pages/Contact.html" target="_parent">Contact</a>
+        <a href="Hobbies.html" target="_top">Hobbies</a>
+        <a href="./pages/favourite_things.html"></a>
+
+        <a href="Current_Projects.html">Current Projects</a>
+        </nav>
+        <h1>Chaitanya Page for Demonstration</h1>
+        <p><b>My name is Chaitanya Namala</b></p>
+        <p><b>Currently working as Associate Consultant in Version1</b></p>
+
+         <h2>Click the link below to send me an email:</h2>
+    
+    <p>
+        <a href="mailto:chaitanyakumari2006"gmail.com?subject=Hello%20Chaitanya&body=This%20is%20a%20test%20email.">
+            Send Email to Chaitanya
+        </a>
+    </p>
+    </body>
+</html>
