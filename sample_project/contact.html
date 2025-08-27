@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio — Contact</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">My Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+      <label class="switch" aria-label="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider"></span>
+      </label>
+    </nav>
+    <div class="a11y-controls">
+      <label>
+        Font size:
+        <select id="fontSize">
+          <option value="100">Normal</option>
+          <option value="110">Large</option>
+          <option value="120">XL</option>
+          <option value="140">XXL</option>
+        </select>
+      </label>
+      <label>
+        Font colour:
+        <input type="color" id="fontColor" value="#1a1a1a" />
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Contact Me</h1>
+      <form id="contactForm" class="grid-form" autocomplete="on">
+        <label>Your name
+          <input id="cName" type="text" placeholder="Jane Doe" required />
+        </label>
+        <label>Your email
+          <input id="cEmail" type="email" placeholder="jane@example.com" required />
+        </label>
+        <label>Subject
+          <input id="cSubject" type="text" placeholder="Hello!" required />
+        </label>
+        <label>Message
+          <textarea id="cMessage" rows="6" placeholder="Write your message..." required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+        <p class="hint">
+          On submit, your email app opens with all fields pre-filled.
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="year"></span> My Portfolio</footer>
+</body>
+</html>

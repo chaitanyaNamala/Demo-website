@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <!-- encoding -->
+         <meta name="viewport" content="width=device-width, initial-scale=1.0">
+         <title>Web Developer Portfolio</title>
+         <link rel="stylesheet" href="style.css" />
+         
+         
+    </head>
+    <body data-page="about">
+
+        <div class="theme-toggle">
+            <div class="theme-slider" id="themeSlider"></div>
+        </div>
+        <header class="site-header">
+            <nav class="nav">
+                <div class="logo">My Portfolio</div>
+                <ul class="nav-links">
+                    <li><a href="index.html" aria-current="page">About</a></li>                
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>    
+                </ul>
+
+                 <div class="theme-slider-container">
+                    <span class="theme-icon">☀️</span>
+                    <div class="theme-slider" onclick="toggleTheme()" id="themeSlider"></div>
+                    <span class="theme-icon">🌙</span>
+                </div>
+            </nav>
+
+            <!-- Accessibility Controls-->
+            <div class="a11y-controls">
+                <label>
+                    Font size:
+                    <select id="fontSize">
+                        <option value="100">Normal</option>
+                        <option value="110">Large</option>
+                        <option value="120">XL</option>
+                        <option value="140">XXL</option>
+                    </select>
+                </label>
+                <label>
+                    Font colour:
+                    <input type="color" id="fontColor" />
+                </label>
+            </div>
+            
+        </header>
+
+        <main class="container">
+            <section class="card about">
+                <img class="hero" src="web_development_image.jpg" alt="Abstract desktop workspace" />
+                <div>
+                    <h1>About this site</h1>
+                    <p> 
+                       Welcome! This portfolio showcases my projects, quick thoughts on the blog, 
+                       and a simple way to reach me. It's intentionally lightweight: plain HTML, CSS, 
+                       and JavaScript.
+                    </p>
+                    <p>
+                        Try the <strong>dark mode slider</strong> (top-right). Your preference is saved in a cookie.
+                        You can also adjust the <strong>font size</strong> and <strong>font colour</strong> for accessibility.
+                    </p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">© <span id="year"></span> My Portfolio</footer>         
+        <script src="script.js"></script>
+    </body>
+</html>

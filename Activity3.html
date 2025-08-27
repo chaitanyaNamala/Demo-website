@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Activity 3 - Radio Buttons</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input {
+            padding: 5px;
+        }
+        button {
+            margin-top: 15px;
+            padding: 8px 15px;
+        }
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Minimum Wage Checker</h1>
+
+    <form id="wageForm" onsubmit="return checkWage()">
+        <p>Select your age range:</p>
+        <label><input type="radio" name="ageGroup" value="16-17"> 16-17</label>
+        <label><input type="radio" name="ageGroup" value="18-20"> 18-20</label>
+        <label><input type="radio" name="ageGroup" value="21-22"> 21-22</label>
+        <label><input type="radio" name="ageGroup" value="23+"> 23+</label>
+
+        <br>
+        <button type="submit">Check Minimum Wage</button>
+    </form>
+
+    <div id="result"></div>
+
+    <script>
+        function checkWage() {
+            let ageGroups = document.getElementsByName("ageGroup");
+            let selectedValue = null;
+
+            for (let i = 0; i < ageGroups.length; i++) {
+                if (ageGroups[i].checked) {
+                    selectedValue = ageGroups[i].value;
+                    break;
+                }
+            }
+
+            if (!selectedValue) {
+                alert("Please select an age range.");
+                return false;
+            }
+
+            let wage;
+            switch (selectedValue) {
+                case "16-17":
+                    wage = "£4.81";
+                    break;
+                case "18-20":
+                    wage = "£6.83";
+                    break;
+                case "21-22":
+                    wage = "£9.18";
+                    break;
+                case "23+":
+                    wage = "£9.50";
+                    break;
+            }
+
+            // Alert for basic requirement
+            alert(`Your minimum wage is ${wage}`);
+
+            // Challenge: write result directly to the document
+            document.getElementById("result").textContent = 
+                `Your selected age group: ${selectedValue}, Minimum wage: ${wage}`;
+
+            return false; // Prevents form submission refresh
+        }
+    </script>
+
+</body>
+</html>

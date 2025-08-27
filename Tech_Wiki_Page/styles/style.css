@@ -1,0 +1,14 @@
+
+ table, th {
+        border: 1px solid black;
+}
+                            
+.title {
+        font-weight: bold;
+}
+.top_table {
+        color: orange;
+}
+* {
+        font-family: Arial, Helvetica, sans-serif;
+}

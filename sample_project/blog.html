@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio — Blog</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body data-page="blog">
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">My Portfolio</a>
+      <ul class="nav-links">
+        <li><a href="index.html">About</a></li>
+        <li><a href="blog.html" aria-current="page">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <label class="switch" aria-label="Toggle dark mode">
+        <input type="checkbox" id="themeToggle" />
+        <span class="slider"></span>
+      </label>
+    </nav>
+    <div class="a11y-controls">
+      <label>
+        Font size:
+        <select id="fontSize">
+          <option value="100">Normal</option>
+          <option value="110">Large</option>
+          <option value="120">XL</option>
+          <option value="140">XXL</option>
+        </select>
+      </label>
+      <label>
+        Font colour:
+        <input type="color" id="fontColor" value="#1a1a1a" />
+      </label>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>New Post</h1>
+      <form id="blogForm" class="grid-form">
+        <label>Title
+          <input required id="postTitle" type="text" placeholder="Post title" />
+        </label>
+        <label>Content
+          <textarea required id="postContent" rows="5" placeholder="Write your thoughts..."></textarea>
+        </label>
+        <button type="submit" class="btn">Publish</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Posts</h2>
+      <div id="posts"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">© <span id="year"></span> My Portfolio</footer>
+</body>
+</html>

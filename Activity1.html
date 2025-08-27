@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Activity 1 - Change Webpage Style</title>
+    <style>
+        body {
+            background-color: lightblue;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        h1 {
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="mainHeading">Welcome to My Page!</h1>
+    <p id="mainText">Click a button below to change my style.</p>
+
+    <button onclick="changeBackground()">Change Background Color</button>
+    <button onclick="changeTextColor()">Change Text Color</button>
+    <button onclick="increaseFontSize()">Increase Font Size</button>
+
+    <script>
+        // Function to change background color
+        function changeBackground() {
+            document.body.style.backgroundColor = "lightgreen";
+        }
+
+        // Function to change text color
+        function changeTextColor() {
+            document.getElementById("mainText").style.color = "red";
+        }
+
+        // Function to increase font size
+        function increaseFontSize() {
+            document.getElementById("mainText").style.fontSize = "24px";
+        }
+    </script>
+
+</body>
+</html>
